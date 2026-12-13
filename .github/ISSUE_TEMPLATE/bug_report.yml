@@ -1,0 +1,70 @@
+name: Bug report
+description: Report a reproducible iPhoneCast problem
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include passwords, tokens, pairing keys, private IP addresses, notifications, or private screen content.
+  - type: input
+    id: version
+    attributes:
+      label: iPhoneCast version or commit
+      placeholder: 1.2.0-alpha.1
+    validations:
+      required: true
+  - type: input
+    id: iphone
+    attributes:
+      label: iPhone model and iOS version
+      placeholder: iPhone 15 Pro / iOS 26.x
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and display refresh rate
+      placeholder: Windows 11 24H2 / 1920x1080 144 Hz
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: Network setup
+      options:
+        - PC wired, iPhone Wi-Fi
+        - PC Wi-Fi 5 GHz, iPhone Wi-Fi 5 GHz
+        - PC Wi-Fi 2.4 GHz, iPhone Wi-Fi 2.4 GHz
+        - Mixed bands
+        - Other / unknown
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start iPhoneCast
+        2. Open Screen Mirroring
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      placeholder: Include received / decoded / presented counters for frame-rate problems.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted logs or screenshots
+      description: Remove private notifications, IP addresses, and screen content before attaching files.

@@ -1,0 +1,41 @@
+name: Device compatibility report
+description: Share a real iPhone and Windows test result
+title: "[Compatibility] "
+labels: ["compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Real-device reports help build an honest compatibility matrix. Please do not report synthetic tests as physical-device results.
+  - type: input
+    id: version
+    attributes:
+      label: iPhoneCast version or commit
+    validations:
+      required: true
+  - type: input
+    id: devices
+    attributes:
+      label: iPhone / iOS / Windows / display
+      placeholder: iPhone 15 Pro, iOS 26.x, Windows 11, 2560x1440 165 Hz
+    validations:
+      required: true
+  - type: input
+    id: network
+    attributes:
+      label: Network setup
+      placeholder: PC wired, iPhone on 5 GHz Wi-Fi, same subnet
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Test result
+      placeholder: |
+        Duration:
+        Content tested:
+        Received / decoded / presented:
+        Audio:
+        Disconnects or errors:
+    validations:
+      required: true

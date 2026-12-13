@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build and release artifacts
+dist/
+build/dist/
+*.exe
+*.dll
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.pyz
+*.ico
+*.rc
+*.o
+*.obj
+runtime/
+packages/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+.token
+.token-*
+
+# Logs and captures
+*.log
+*.pcap
+*.pcapng
+recordings/
+screenshots/private/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini

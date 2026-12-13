@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/xytx1223/iPhoneCast-Windows/security/policy
+    about: Please use private vulnerability reporting instead of a public issue.
